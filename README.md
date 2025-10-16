@@ -1,2 +1,2 @@
 # Intellisave
-A categorise the upi transaction and suggest saving solution for the user 
+UPI categorizer and suggesting saving suggestions for the user.
